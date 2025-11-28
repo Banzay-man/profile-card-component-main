@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: hsl(185, 75%, 39%);
+    display: flex;
+    align-items: center;
+    width:100vw;
+    height:100vh;
+}
+
+.bg-pattern-top {
+    position: fixed;
+    left: 0;
+    top: 0;
+    transform: translate(-50%, -50%);
+}
+
+
+@media (max-width: 1280px) {
+    .bg-pattern-top {
+        transform: translate(-55%, -55%);
+    }
+}
+
+@media (max-width: 1220px) {
+    .bg-pattern-top {
+        transform: translate(-60%, -60%);
+    }
+}
+
+@media (max-width: 1140px) {
+    .bg-pattern-top {
+        transform: translate(-65%, -65%);
+    }
+}
+
+@media (max-width: 1024px) {
+    .bg-pattern-top {
+        transform: translate(-70%, -70%);
+    }
+}
+
+@media (max-width: 768px) {
+    .bg-pattern-top {
+        transform: translate(-75%, -75%);
+    }
+}
+
+@media (max-width: 420px) {
+    .bg-pattern-top {
+        transform: translate(-80%, -80%);
+    }
+}
+
+.bg-pattern-bottom {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    transform: translate(55%, 55%);
+}
+
+@media (max-width: 1280px) {
+    .bg-pattern-bottom {
+        transform: translate(55%, 55%);
+    }
+}
+
+@media (max-width: 1220px) {
+    .bg-pattern-bottom {
+        transform: translate(60%, 60%);
+    }
+}
+
+@media (max-width: 1140px) {
+    .bg-pattern-bottom {
+        transform: translate(65%, 65%);
+    }
+}
+
+@media (max-width: 1024px) {
+    .bg-pattern-bottom {
+        transform: translate(70%, 70%);
+    }
+}
+
+@media (max-width: 768px) {
+    .bg-pattern-bottom {
+        transform: translate(75%, 75%);
+    }
+}
+
+@media (max-width: 420px) {
+    .bg-pattern-bottom {
+        transform: translate(80%, 80%);
+    }
+}
+
+.card-container {
+    margin: 0 auto;
+    text-align: center;
+}
+
+.card-wrapper {
+    max-width: 420px;
+    background-color: #fff;
+    border-radius: 15px;
+}
+
+.card-container img {
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+.content img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 4px solid #FFF;
+    margin-top: -52px;
+    margin-bottom: 20px;
+}
+
+.content h2 {
+    color: hsl(229, 23%, 23%);
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.content h2 span {
+    color: hsl(227, 10%, 46%);
+    font-weight: 400;
+}
+
+.content p {
+    color: hsl(227, 10%, 46%);
+    font-size: 13px;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid hsla(227, 10%, 46%, 0.2);
+    padding: 30px 50px;
+    margin-top: 30px;
+}
+
+.footer p.num {
+    font-size: 18px;
+    color: hsl(229, 23%, 23%);
+    font-weight: 700;
+    margin-bottom: 5px;
+}
